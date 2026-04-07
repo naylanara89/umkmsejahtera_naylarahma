@@ -1,0 +1,8 @@
+<?php
+include "koneksi.php";
+
+$query = mysqli_query($koneksi, "SELECT COUNT(*) as total FROM staf where role='staf'");
+$jumlah_staf = mysqli_num_rows($query);
+
+echo "Total staf: " . $jumlah_staf;
+?>
